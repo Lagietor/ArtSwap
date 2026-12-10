@@ -1,4 +1,4 @@
-FROM php:8.0.2-apache-buster
+FROM php:8.3-apache-bookworm
 
 RUN apt update && apt install -y nano openssh-server zip unzip zlib1g-dev libpng-dev libfreetype6-dev libjpeg62-turbo-dev libicu-dev
 
