@@ -5,11 +5,21 @@
     "react-cookie": "^7.1.4",
     "react-hook-form": "^7.51.4",
     "react-jwt": "^1.2.1",
-    "react-router-dom": "^6.23.0",
+    "react-router-dom": "^7.18.7",
     "react-toastify": "^10.0.5",
     "reactjs-popup": "^2.0.6"
   },
   "devDependencies": {
     "hardhat": "^2.22.15"
+  },
+  "overrides": {
+    "glob": "^14.0.6",
+    "minimatch@>=7 <11.0.8": "^11.0.8",
+    "serialize-javascript": "^7.1.5",
+    "tmp": "^0.2.7",
+    "cookie": "^0.7.2",
+    "diff@5": "^5.2.2",
+    "diff@7": "^8.0.3",
+    "ws@8": "^8.23.2"
   }
 }

@@ -62,7 +62,7 @@ services:
       - some_network
 
   react_app:
-    image: node:18
+    image: node:22
     container_name: '${APP_NAME}-react'
     volumes:
       - "${FRONT_PATH}:/app"

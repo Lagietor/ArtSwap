@@ -51,7 +51,7 @@ Kontrakt [`MyNFT.sol`](Solidity/contracts/MyNFT.sol) rozszerza `ERC721URIStorage
 ### Wymagania
 
 - Docker z Docker Compose
-- Node.js 18 lub nowszy
+- Node.js 20.19 lub nowszy
 - [Ganache](https://archive.trufflesuite.com/ganache/) nasłuchujący na porcie `7545`
 - rozszerzenie MetaMask w przeglądarce
 - własne dane dostępowe Google (OAuth i konto usługi z dostępem do Google Drive) oraz aplikacja OAuth GitHub
